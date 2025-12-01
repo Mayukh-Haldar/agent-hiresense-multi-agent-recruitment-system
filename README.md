@@ -347,19 +347,7 @@ RECRUITMENT-AGENT/
 
 ---
 
-# 📹 **9. Notes for Video Submission**
-
-Your 3-minute demo should include:
-
-1. **Problem + why agents**
-2. Architecture diagram
-3. Tools used (PDF, FFmpeg, Cloud STT, Google Search, OpenAPI, SQLite memory)
-4. Demo: input → report → PDF → JSON
-5. Build summary
-
----
-
-# ⚠️ **10. Limitations**
+# ⚠️ **9. Limitations**
 
 * Requires network access for Speech-to-Text and Google Search
 * Large PDFs/videos may increase runtime
@@ -369,7 +357,7 @@ Your 3-minute demo should include:
 
 ---
 
-# 🛠️ **11. Future Enhancements**
+# 🛠️ **10. Future Enhancements**
 
 * Coding evaluation agent (unit-test-based)
 * ATS API integration (Workday/Greenhouse)
@@ -380,7 +368,7 @@ Your 3-minute demo should include:
 
 ---
 
-# 🎉 **12. Conclusion**
+# 🎉 **11. Conclusion**
 
 **AgentHireSense** is a robust, enterprise-ready multi-agent hiring intelligence platform demonstrating the full power of:
 
