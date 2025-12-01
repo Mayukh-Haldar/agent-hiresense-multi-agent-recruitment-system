@@ -1,0 +1,71 @@
+# ============================================================
+# Core Agent & Cloud Libraries
+# ============================================================
+# ADK with Vertex AI and A2A protocol support
+google-adk[vertex,a2a]>=1.18.0
+
+# Google Cloud Vertex AI SDK
+google-cloud-aiplatform
+sqlalchemy-spanner
+
+# ============================================================
+# Standard Tools
+# ============================================================
+# For parsing PDF resumes
+pdfminer.six
+
+# For making HTTP requests (e.g., for OpenAPI tools)
+requests
+
+# ============================================================
+# UI & Reporting
+# ============================================================
+# For the web dashboard
+streamlit
+aiosqlite
+
+# For pretty printing in the console (Markdown, JSON)
+rich
+
+# For converting Markdown reports to PDF
+pdfkit
+markdown
+
+# ============================================================
+# Observability (Logging, Tracing, Metrics)
+# ============================================================
+opentelemetry-api
+opentelemetry-sdk
+# OTLP is a standard for exporting telemetry data
+opentelemetry-exporter-otlp-proto-http
+# For exporting traces directly to Google Cloud Trace
+opentelemetry-exporter-gcp-trace
+
+# ============================================================
+# Environment Management
+# ============================================================
+python-dotenv
+
+# ============================================================
+# Deep Learning Dependencies for Tools (Whisper)
+# ============================================================
+
+# For audio transcription via OpenAI Whisper
+git+https://github.com/openai/whisper.git
+
+# --- PyTorch (Whisper Dependency) ---
+# IMPORTANT: Choose ONE of the following sections based on your hardware.
+# Comment out the section you are NOT using.
+
+# --- OPTION 1: For systems WITH an NVIDIA GPU (CUDA 12.1) ---
+# This is much faster for transcription.
+torch==2.3.1+cu121
+torchaudio==2.3.1+cu121
+torchvision==0.18.1+cu121
+-f https://download.pytorch.org/whl/torch_stable.html
+
+# --- OPTION 2: For systems WITHOUT an NVIDIA GPU (CPU only) ---
+# Uncomment the following three lines if you do not have a CUDA-enabled GPU.
+# torch
+# torchaudio
+# torchvision

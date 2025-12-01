@@ -1,0 +1,81 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environment
+venv/
+.env/
+*.env
+!/.env.example
+
+# ==========================
+# OS / Editor / IDE
+# ==========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ==========================
+# Project: Sensitive / Local Files
+# ==========================
+
+# Google Cloud credentials
+*.json
+# (If you want to expose a template, use service-account.example.json)
+
+# Secrets
+local_memory.pkl
+local_sessions.db
+memory.db
+
+# Audio / Video input files
+interviews/*.mp4
+interviews/*.wav
+
+# Agent sessions
+session_store/
+*.db-journal
+
+# ==========================
+# Build / Reports / Output
+# ==========================
+reports/
+reports_md/
+ats/shortlists/
+ats/*.json
+evaluation/*.log
+
+# PDF generated reports
+*.pdf
+
+# ==========================
+# Logs & Temp
+# ==========================
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+cache/
+*.cache
+
+# ==========================
+# Kaggle / Notebook Artifacts
+# ==========================
+.ipynb_checkpoints/
+*.ipynb
+
+# ==========================
+# Python packaging (not needed)
+# ==========================
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,46 @@
+RECRUITMENT-AGENT/
+│
+├── ats/                        # Auto-generated ATS shortlists (JSON)
+│   └── shortlists/
+│
+├── deployment/                 # Deployment utilities (optional)
+│   └── deploy.py
+│
+├── evaluation/                 # Internal evaluation scripts
+│   ├── quick_eval.py
+│   └── test_config.json
+│
+├── interviews/                 # Video/audio inputs for interview analysis
+│   ├── interview_demo.mp4
+│   └── interview_demo.wav
+│
+├── reports/                    # Generated recruiter PDF reports
+├── reports_md/                 # Markdown versions of reports
+│
+├── resumes/                    # User-provided resume PDFs
+│
+├── src/
+│   ├── agents/
+│   │   ├── pipeline.py         # Main multi-agent pipeline
+│   │   └── follow_up.py        # Loop agent for Q&A
+│   │
+│   ├── tools/
+│   │   ├── standard_tools.py   # PDF, audio extraction, STT, shortlist save
+│   │   ├── openapi_tools.py    # Holiday API toolset
+│   │   ├── memory_tools.py     # SQLite persistent memory
+│   │   └── a2a_skill_client.py # Remote A2A service client
+│   │
+│   ├── utils/
+│   │   ├── pdf_export.py       # Markdown → PDF exporter
+│   │   ├── pretty_print.py     # Terminal printing (Rich)
+│   │   └── save_json.py
+│   │
+│   └── models_config.py        # Gemini 2.5 model configuration
+│
+├── main.py                     # Standard pipeline runner
+├── main_interactive.py         # Interactive (pause/resume) runner
+│
+├── requirements.txt            # Environment dependencies
+├── .env.example                # Template for environment variables
+├── README.md                   # Main project documentation
+└── WRITEUP.md                  # Kaggle competition writeup
