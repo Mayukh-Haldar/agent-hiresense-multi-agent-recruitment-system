@@ -1,0 +1,14 @@
+{
+  "criteria": {
+    "response_contains_sections": [
+      "Job Description Summary",
+      "Candidates Shortlisted",
+      "Detailed Candidate Analysis",
+      "Interview Assessment",
+      "Skill Testing Results",
+      "Relocation Insights",
+      "Recommendation"
+    ],
+    "require_json_block": false
+  }
+}

@@ -28,7 +28,7 @@ Thumbs.db
 # ==========================
 
 # Google Cloud credentials
-*.json
+# *.json
 # (If you want to expose a template, use service-account.example.json)
 
 # Secrets
